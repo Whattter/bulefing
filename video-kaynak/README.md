@@ -23,3 +23,5 @@ Bitmiş videolar bu yedekte yok (indirilmiş olmalı). Siyah saçlı gözlüklü
 - Ortam: bash'te internet kapalı olabilir (pip yok), ffmpeg + PIL var.
 
 - 5 li video kalıbı: giriş ve kapanış Türkçe, kartlarda ortada İngilizce. Her videoda konu, arka plan ve kıyafet farklı olsun. Ses cümleleri önce kullanıcıya verilir, sesler gelince render edilir.
+
+- 5 yanlış arkadaş (#4 yapıldı, kütüphane arka planı, krem kazak/bordo hırka, bulef_5conj5): actually, eventually, fabric, magazine, sympathetic.
