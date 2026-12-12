@@ -25,3 +25,5 @@ Bitmiş videolar bu yedekte yok (indirilmiş olmalı). Siyah saçlı gözlüklü
 - 5 li video kalıbı: giriş ve kapanış Türkçe, kartlarda ortada İngilizce. Her videoda konu, arka plan ve kıyafet farklı olsun. Ses cümleleri önce kullanıcıya verilir, sesler gelince render edilir.
 
 - 5 yanlış arkadaş (#4 yapıldı, kütüphane arka planı, krem kazak/bordo hırka, bulef_5conj5): actually, eventually, fabric, magazine, sympathetic.
+
+- 5 modal verb (sahil gün batımı, sarı tişört/çiçekli gömlek, bulef_5conj6; numaralar ve açıklamalar Türkçe, sadece kelime ve örnek cümle İngilizce): must, mustn't, should, might, could.
