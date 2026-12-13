@@ -27,3 +27,6 @@ Bitmiş videolar bu yedekte yok (indirilmiş olmalı). Siyah saçlı gözlüklü
 - 5 yanlış arkadaş (#4 yapıldı, kütüphane arka planı, krem kazak/bordo hırka, bulef_5conj5): actually, eventually, fabric, magazine, sympathetic.
 
 - 5 modal verb (sahil gün batımı, sarı tişört/çiçekli gömlek, bulef_5conj6; numaralar ve açıklamalar Türkçe, sadece kelime ve örnek cümle İngilizce): must, mustn't, should, might, could.
+
+## 5 Karisan Fiil Cifti (13 Aralik 2026)
+make/do, say/tell, borrow/lend, bring/take, look/watch. Uzay istasyonu, turuncu/mavi uzay kiyafeti. Aria: intro, make/do, bring/take, outro; Mike: say/tell, borrow/lend, look/watch. Kaynak: bulef_5fiil.zip (TIMES elle ayarli).
