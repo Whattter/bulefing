@@ -30,3 +30,6 @@ Bitmiş videolar bu yedekte yok (indirilmiş olmalı). Siyah saçlı gözlüklü
 
 ## 5 Karisan Fiil Cifti (13 Aralik 2026)
 make/do, say/tell, borrow/lend, bring/take, look/watch. Uzay istasyonu, turuncu/mavi uzay kiyafeti. Aria: intro, make/do, bring/take, outro; Mike: say/tell, borrow/lend, look/watch. Kaynak: bulef_5fiil.zip (TIMES elle ayarli).
+
+## 5 Phrasal Verb (16 Aralik 2026)
+give up, run out of, put off, come up with, get along with. Kafe arka plani, pembe kazak kiz / yesil hirka erkek. Tum sesler Aria (kiz konusur, erkek sessiz). Numaralar+Turkce anlam Turkce, ornek cumle Ingilizce. Kaynak: bulef_5phr.zip (TIMES elle).
