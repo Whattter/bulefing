@@ -33,3 +33,6 @@ make/do, say/tell, borrow/lend, bring/take, look/watch. Uzay istasyonu, turuncu/
 
 ## 5 Phrasal Verb (16 Aralik 2026)
 give up, run out of, put off, come up with, get along with. Kafe arka plani, pembe kazak kiz / yesil hirka erkek. Tum sesler Aria (kiz konusur, erkek sessiz). Numaralar+Turkce anlam Turkce, ornek cumle Ingilizce. Kaynak: bulef_5phr.zip (TIMES elle).
+
+## 5 Phrasal Verb #2 (17 Aralik 2026)
+figure out, turn down, set up, take off, bump into. Sonbahar parki, mor sweatshirt kiz / turuncu ceket erkek. Tum sesler Aria. Kaynak: bulef_5phr2.zip.
