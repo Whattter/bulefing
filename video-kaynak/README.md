@@ -36,3 +36,6 @@ give up, run out of, put off, come up with, get along with. Kafe arka plani, pem
 
 ## 5 Phrasal Verb #2 (17 Aralik 2026)
 figure out, turn down, set up, take off, bump into. Sonbahar parki, mor sweatshirt kiz / turuncu ceket erkek. Tum sesler Aria. Kaynak: bulef_5phr2.zip.
+
+## 5 Phrasal Verb #3 (19 Aralik 2026)
+look up, break down, carry on, call off, fill in. Kis/kar sahnesi, kirmizi kaban kiz / lacivert kaban erkek. Tum sesler Aria. Kaynak: bulef_5phr3.zip.
