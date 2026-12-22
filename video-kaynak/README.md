@@ -39,3 +39,6 @@ figure out, turn down, set up, take off, bump into. Sonbahar parki, mor sweatshi
 
 ## 5 Phrasal Verb #3 (19 Aralik 2026)
 look up, break down, carry on, call off, fill in. Kis/kar sahnesi, kirmizi kaban kiz / lacivert kaban erkek. Tum sesler Aria. Kaynak: bulef_5phr3.zip.
+
+## 5 Gunluk Kalip (22 Aralik 2026)
+Its up to you, Im in, No worries, Im on my way, Take your time. Havalimani, sari yagmurluk kiz / gri takim erkek. Tum sesler Aria. Ornek cumle kalibi tekrarla basliyor (e = tekrar eden kalip). Kaynak: bulef_5kal.zip.
