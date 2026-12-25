@@ -42,3 +42,6 @@ look up, break down, carry on, call off, fill in. Kis/kar sahnesi, kirmizi kaban
 
 ## 5 Gunluk Kalip (22 Aralik 2026)
 Its up to you, Im in, No worries, Im on my way, Take your time. Havalimani, sari yagmurluk kiz / gri takim erkek. Tum sesler Aria. Ornek cumle kalibi tekrarla basliyor (e = tekrar eden kalip). Kaynak: bulef_5kal.zip.
+
+## 5 Kibar Rica/Reddetme Kalibi (25 Aralik 2026)
+Could you help me, Would you mind, Id rather not, Maybe next time, Im afraid I cant. Restoran, lacivert kazak kiz / bordo yelek erkek. Tum sesler Aria. Kaynak: bulef_5rica.zip.
