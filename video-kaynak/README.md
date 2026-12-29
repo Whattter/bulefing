@@ -45,3 +45,6 @@ Its up to you, Im in, No worries, Im on my way, Take your time. Havalimani, sari
 
 ## 5 Kibar Rica/Reddetme Kalibi (25 Aralik 2026)
 Could you help me, Would you mind, Id rather not, Maybe next time, Im afraid I cant. Restoran, lacivert kazak kiz / bordo yelek erkek. Tum sesler Aria. Kaynak: bulef_5rica.zip.
+
+## 5 Cok Demenin Yolu (29 Aralik 2026)
+extremely, incredibly, absolutely, totally, pretty. Muze galerisi, yesil ceket kiz / kahverengi ceket erkek. Tum sesler Aria. Kaynak: bulef_cok.zip (chars_c yok; chars_g/chars2_g hazir, chars_f/chars2_f ile birlikte).
